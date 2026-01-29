@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ethereal Gowns | Mode de Soirée de Luxe</title>
+    <title>Atwab Smail</title>
     <link rel="icon" type="image/png" href="https://i.ibb.co/HLVyH9LQ/Gemini-Generated-Image-hq29lahq29lahq29.png">
     
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -39,6 +39,42 @@
         ul { list-style: none; }
         img, video { max-width: 100%; display: block; }
 
+        /* LOADING SCREEN STYLES */
+        #loading-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-color: #000; z-index: 9999;
+            display: flex; flex-direction: column;
+            justify-content: center; align-items: center;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        #loading-screen.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+
+        .loader-logo {
+            font-family: var(--font-heading); font-size: 3rem; color: var(--accent-color);
+            margin-bottom: 20px; letter-spacing: 2px;
+            animation: pulse 2s infinite;
+        }
+
+        .loader-bar-container {
+            width: 80%; max-width: 300px; height: 4px;
+            background: #333; border-radius: 2px; overflow: hidden;
+        }
+
+        .loader-bar-fill {
+            height: 100%; width: 0%;
+            background: var(--accent-color);
+            transition: width 0.2s linear;
+        }
+
+        .loader-text {
+            margin-top: 10px; color: #666; font-size: 0.9rem; font-family: monospace;
+        }
+
+        @keyframes pulse { 0% { opacity: 0.6; } 50% { opacity: 1; } 100% { opacity: 0.6; } }
+
+
+        /* HEADER */
         header { background-color: var(--bg-nav); box-shadow: 0 2px 10px var(--shadow); position: fixed; width: 100%; top: 0; z-index: 1000; }
         nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; }
         .logo { font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; color: var(--text-head); letter-spacing: 1px; }
@@ -138,13 +174,11 @@
         .arrow-left { left: 10px; }
         .arrow-right { right: 10px; }
 
-        /* REVIEWS */
         .reviews { padding: 4rem 2rem; background: var(--bg-card); border-top: 1px solid var(--shadow); }
         .review-stats { text-align: center; margin-bottom: 1rem; }
         .rating-number { font-size: 4rem; font-weight: 700; color: var(--text-head); font-family: var(--font-heading); line-height: 1; }
         .stars { color: var(--accent-color); font-size: 1.5rem; margin-top: 10px; }
         
-        /* LOCATION SECTION */
         .location { padding: 4rem 2rem; background: var(--bg-body); border-top: 1px solid var(--shadow); text-align: center; }
         .map-wrapper { 
             max-width: 1000px; height: 400px; margin: 2rem auto; 
@@ -158,7 +192,6 @@
         }
         .map-btn:hover { transform: translateY(-3px); box-shadow: 0 5px 15px var(--shadow); }
 
-        /* Favorites Sidebar */
         .favorites-sidebar { position: fixed; top: 0; right: -350px; width: 320px; height: 100%; background: var(--bg-card); box-shadow: -5px 0 15px rgba(0,0,0,0.1); z-index: 2001; transition: right 0.3s ease; display: flex; flex-direction: column; }
         .favorites-sidebar.active { right: 0; }
         .fav-header { padding: 20px; border-bottom: 1px solid var(--shadow); display: flex; justify-content: space-between; align-items: center; }
@@ -170,7 +203,6 @@
         .fav-info { flex: 1; display: flex; align-items: center; }
         .fav-remove { color: red; font-size: 0.8rem; cursor: pointer; text-decoration: underline; }
 
-        /* Modal */
         .modal-overlay, .story-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 2000; display: flex; justify-content: center; align-items: center; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
         .modal-overlay.active, .story-overlay.active { opacity: 1; pointer-events: all; }
 
@@ -255,9 +287,18 @@
 </head>
 <body>
 
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen">
+        <div class="loader-logo">ETHEREAL</div>
+        <div class="loader-bar-container">
+            <div class="loader-bar-fill" id="loader-fill"></div>
+        </div>
+        <div class="loader-text" id="loader-text">Chargement... 0%</div>
+    </div>
+
     <header>
         <nav>
-            <div class="logo">ETHEREAL <span>GOWNS</span></div>
+            <div class="logo">Atwab <span>Smail</span></div>
             <div class="nav-right">
                 <ul class="nav-links">
                     <li><a href="index.html">Accueil</a></li>
@@ -304,7 +345,6 @@
         <div style="position: relative;">
             <button class="mobile-scroll-arrow arrow-left" onclick="scrollGrid(-1)"><i class="fas fa-chevron-left"></i></button>
             <div class="product-grid" id="product-container">
-                <!-- Text Removed -->
             </div>
             <button class="mobile-scroll-arrow arrow-right" onclick="scrollGrid(1)"><i class="fas fa-chevron-right"></i></button>
         </div>
@@ -327,7 +367,6 @@
         </div>
     </section>
 
-    <!-- LOCATION SECTION -->
     <section class="location">
         <div class="section-header">
             <h2 class="section-title">Nous Trouver</h2>
@@ -393,9 +432,9 @@
             </div>
             <div class="footer-col">
                 <h4>Contact & Réseaux</h4>
-                <ul><li>support@etherealgowns.com</li></ul>
+                <ul><li>atwabsmail@gmail.com</li></ul>
                 <div class="social-icons">
-                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/atwab_smail/" target="_blank"><i class="fab fa-instagram"></i></a>
                     <a href="https://wa.me/212690646022" target="_blank"><i class="fab fa-whatsapp"></i></a>
                 </div>
             </div>
@@ -411,17 +450,95 @@
         let isShowingPreview = false;
         let currentStoryIndex = 0, storyTimer, storyPaused = false, storyDuration = 5000, startTime, remainingTime;
 
-        fetch('products.json')
-            .then(res => res.json())
-            .then(data => {
-                if (Array.isArray(data)) { allProducts = data; } 
-                else { allProducts = data.products || []; allStories = data.stories || []; }
-                renderProducts(allProducts);
-                renderStories(allStories);
-                checkUrlForProduct();
-                updateFavCount();
-            })
-            .catch(err => console.error("Erreur de chargement:", err));
+        // START PRELOADING LOGIC
+        const loaderScreen = document.getElementById('loading-screen');
+        const loaderFill = document.getElementById('loader-fill');
+        const loaderText = document.getElementById('loader-text');
+
+        // Check if user has visited before to potentially skip loader
+        // Note: We will run the fetch regardless to update content, but only show loader on first visit
+        const hasVisited = localStorage.getItem('site_assets_cached');
+
+        if (hasVisited) {
+            // If visited, hide loader immediately but still fetch data
+            loaderScreen.classList.add('hidden');
+            loadData(false); 
+        } else {
+            // First time: Show loader and pre-fetch images
+            loadData(true);
+        }
+
+        function loadData(isFirstTime) {
+            fetch('products.json')
+                .then(res => res.json())
+                .then(data => {
+                    if (Array.isArray(data)) { allProducts = data; } 
+                    else { allProducts = data.products || []; allStories = data.stories || []; }
+                    
+                    if (isFirstTime) {
+                        preloadImages(allProducts);
+                    } else {
+                        renderApp();
+                    }
+                })
+                .catch(err => {
+                    console.error("Erreur de chargement:", err);
+                    if(isFirstTime) hideLoader(); // Fail safe
+                });
+        }
+
+        function preloadImages(products) {
+            let loadedCount = 0;
+            const imageUrls = [];
+            
+            // Collect all unique URLs
+            products.forEach(p => {
+                if(p.image) imageUrls.push(p.image);
+                if(p.previewImage) imageUrls.push(p.previewImage);
+            });
+
+            const total = imageUrls.length;
+            if(total === 0) { hideLoader(); renderApp(); return; }
+
+            imageUrls.forEach(url => {
+                const img = new Image();
+                img.src = url;
+                img.onload = () => {
+                    loadedCount++;
+                    updateProgress(loadedCount, total);
+                };
+                img.onerror = () => {
+                    loadedCount++;
+                    updateProgress(loadedCount, total);
+                };
+            });
+        }
+
+        function updateProgress(loaded, total) {
+            const percent = Math.round((loaded / total) * 100);
+            loaderFill.style.width = percent + '%';
+            loaderText.innerText = `Chargement... ${percent}%`;
+
+            if (loaded >= total) {
+                setTimeout(() => {
+                    hideLoader();
+                    renderApp();
+                    localStorage.setItem('site_assets_cached', 'true');
+                }, 500);
+            }
+        }
+
+        function hideLoader() {
+            loaderScreen.classList.add('hidden');
+        }
+
+        function renderApp() {
+            renderProducts(allProducts);
+            renderStories(allStories);
+            checkUrlForProduct();
+            updateFavCount();
+        }
+        // END PRELOADING LOGIC
 
         function filterCategory(cat) {
             currentFilter = cat;
@@ -441,7 +558,6 @@
                 return; 
             }
             
-            // Build one big HTML string
             let fullHtml = '';
             
             filtered.forEach(product => {
@@ -473,7 +589,8 @@
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         const img = entry.target;
-                        img.src = img.dataset.src;
+                        // Since we preloaded, the browser cache will serve this instantly
+                        img.src = img.dataset.src; 
                         img.onload = () => img.classList.add('loaded');
                         obs.unobserve(img);
                     }
