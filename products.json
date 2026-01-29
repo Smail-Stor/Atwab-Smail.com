@@ -1,0 +1,245 @@
+{
+  "products": [
+    {
+      "id": 1738000000001,
+      "image": "https://i.ibb.co/3YvC3qhf/Whats-App-Image-2026-01-26-at-04-31-39-1.jpg",
+      "previewImage": "",
+      "category": "jalaba"
+    },
+    {
+      "id": 1738000000002,
+      "image": "https://i.ibb.co/39pW5nBz/41b63ec9-1859-43a2-ae71-744ab9dfb9b9.jpg",
+      "previewImage": "",
+      "category": "jalaba"
+    },
+    {
+      "id": 1738000000003,
+      "image": "https://i.ibb.co/wZFw01N8/93acf1a5-c8fa-493b-93c3-8caa17f47e57.jpg",
+      "previewImage": "https://i.ibb.co/p6QcTKS2/Gemini-Generated-Image-2vaqho2vaqho2vaq.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000004,
+      "image": "https://i.ibb.co/zHLBL624/554a9c77-7e0d-445c-8f05-ecc4b2bf4a7e.jpg",
+      "previewImage": "https://i.ibb.co/Lqd4t7g/Gemini-Generated-Image-dbobmkdbobmkdbob.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000005,
+      "image": "https://i.ibb.co/KxF2nkyG/020bacab-362b-42a3-8518-6dd82c3f2681.jpg",
+      "previewImage": "https://i.ibb.co/8CChgS1/Gemini-Generated-Image-qhb7odqhb7odqhb7.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000006,
+      "image": "https://i.ibb.co/p6FpYMMN/19ea11de-d926-448d-8dd4-484adbe2d733.jpg",
+      "previewImage": "https://i.ibb.co/cSQ4Hcdr/Gemini-Generated-Image-wxd0ffwxd0ffwxd0.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000007,
+      "image": "https://i.ibb.co/RkrwrLvq/451495d5-b42b-4871-8543-80f186d7b3bd.jpg",
+      "previewImage": "https://i.ibb.co/ZpH9vwcS/Gemini-Generated-Image-5kgbbk5kgbbk5kgb.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000008,
+      "image": "https://i.ibb.co/9m0HH8tV/f2bc061b-7317-407b-a5cc-1b7daa3456c5.jpg",
+      "previewImage": "https://i.ibb.co/HfBZ2qd0/Gemini-Generated-Image-v4px1iv4px1iv4px.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000009,
+      "image": "https://i.ibb.co/zVqgD1LR/1bb8b464-b68a-44ac-a7a5-467f8725a80c.jpg",
+      "previewImage": "https://i.ibb.co/ccqXXh7y/Gemini-Generated-Image-qd494hqd494hqd49.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000010,
+      "image": "https://i.ibb.co/FLRjgpHV/49c2ba84-48f6-48f5-8833-955ad303a73a.jpg",
+      "previewImage": "https://i.ibb.co/ZpB2BHv4/Gemini-Generated-Image-uig05iuig05iuig0.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000011,
+      "image": "https://i.ibb.co/ymnJ2TJM/e158cc86-d32c-4dbf-9d30-ccd62cfec498.jpg",
+      "previewImage": "https://i.ibb.co/9HvW5KQP/Gemini-Generated-Image-vb13ivb13ivb13iv.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000012,
+      "image": "https://i.ibb.co/wrhLJ3qm/7e36c64f-c02a-4a88-bfa5-4dad251a4c54.jpg",
+      "previewImage": "https://i.ibb.co/WNrqvxHh/Gemini-Generated-Image-asrm72asrm72asrm.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000013,
+      "image": "https://i.ibb.co/HfYZx98w/f2574dee-9059-4651-b476-a59cb9a08ca0.jpg",
+      "previewImage": "https://i.ibb.co/1tZ9cRvN/Gemini-Generated-Image-grqh0ogrqh0ogrqh.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000014,
+      "image": "https://i.ibb.co/6JbgrTwp/cd44140c-8802-4e8a-a20b-1e31c8658f6e.jpg",
+      "previewImage": "https://i.ibb.co/Xr5YFyY9/Gemini-Generated-Image-95srtn95srtn95sr-1.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000015,
+      "image": "https://i.ibb.co/HpqxPCWb/f17aa052-6bf6-4a5a-bed4-b5d894320355.jpg",
+      "previewImage": "https://i.ibb.co/RpxtPP29/Gemini-Generated-Image-orhzsoorhzsoorhz.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000016,
+      "image": "https://i.ibb.co/S7Dj5xJ3/226341c2-8c77-4630-9db8-440f91eadf45.jpg",
+      "previewImage": "https://i.ibb.co/20zMN91j/Gemini-Generated-Image-hwx30chwx30chwx3.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000017,
+      "image": "https://i.ibb.co/xqJ0rTVW/3d115539-a846-4ec6-bb9d-5951a3d1fcac.jpg",
+      "previewImage": "https://i.ibb.co/b5bxbtdJ/Gemini-Generated-Image-s3kptis3kptis3kp.png",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000018,
+      "image": "https://i.ibb.co/dJfBd5nS/0aa1419b-3e10-4884-9200-a53110e23a36.jpg",
+      "previewImage": "",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000019,
+      "image": "https://i.ibb.co/4ZN3mmzh/aa3c36f5-a30f-4ba8-9441-4bbc926da61b.jpg",
+      "previewImage": "",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000020,
+      "image": "https://i.ibb.co/Fk6wddN2/5f9e16f2-b5a3-4373-871a-134e0f8a98a5.jpg",
+      "previewImage": "",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000021,
+      "image": "https://i.ibb.co/Ld2QGTjW/0f787a44-dabc-4f93-b79d-0feb912fe0f7.jpg",
+      "previewImage": "",
+      "category": "takchita"
+    },
+    {
+      "id": 1738000000022,
+      "image": "https://i.ibb.co/whMPdzxT/d8ef7294-9eee-4d50-9e38-7a1fd62b4dc9.jpg",
+      "previewImage": "",
+      "category": "cape"
+    },
+    {
+      "id": 1738000000023,
+      "image": "https://i.ibb.co/WNFgx9Mx/721b4fa4-caa2-462a-9567-1b2fc979a827.jpg",
+      "previewImage": "",
+      "category": "cape"
+    },
+    {
+      "id": 1738000000024,
+      "image": "https://i.ibb.co/XZKNrmJx/3b422eb2-67c8-4af7-9b5c-a93ff32298fd.jpg",
+      "previewImage": "",
+      "category": "cape"
+    },
+    {
+      "id": 1738000000025,
+      "image": "https://i.ibb.co/FL4qZLNd/gown-17.jpg",
+      "previewImage": "https://i.ibb.co/Q3Cv2n5t/caftan-17.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000026,
+      "image": "https://i.ibb.co/4HDDPRb/gown-16.jpg",
+      "previewImage": "https://i.ibb.co/dskx1ns6/caftan-16.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000027,
+      "image": "https://i.ibb.co/rKJSyNpG/gown-15.jpg",
+      "previewImage": "https://i.ibb.co/HLQVNfpM/caftan-15.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000028,
+      "image": "https://i.ibb.co/mrXvwDTj/gown-14.jpg",
+      "previewImage": "https://i.ibb.co/B5qR9KGq/caftan-14.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000029,
+      "image": "https://i.ibb.co/8nv4Bdt3/gown-13.jpg",
+      "previewImage": "https://i.ibb.co/yFQVM5c8/caftan-13.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000030,
+      "image": "https://i.ibb.co/WpW0WMdn/gown-12.jpg",
+      "previewImage": "https://i.ibb.co/ycBTM7nH/caftan-12.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000031,
+      "image": "https://i.ibb.co/hFJXZF5f/gown-10.jpg",
+      "previewImage": "https://i.ibb.co/6cRPYjsH/caftan-10.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000032,
+      "image": "https://i.ibb.co/B2ZSmFCg/gown-9.jpg",
+      "previewImage": "https://i.ibb.co/Vc27LR5R/caftan-9.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000033,
+      "image": "https://i.ibb.co/mrvbN6g3/gown-8.jpg",
+      "previewImage": "https://i.ibb.co/hRdX8wRf/caftan-8.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000034,
+      "image": "https://i.ibb.co/MxPHqPvS/gown-7.jpg",
+      "previewImage": "https://i.ibb.co/KB8n670/caftan-7.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000035,
+      "image": "https://i.ibb.co/hJ89zYQV/gown-6.jpg",
+      "previewImage": "https://i.ibb.co/GQwRM28f/caftan-6.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000036,
+      "image": "https://i.ibb.co/kgKDhMr1/gown-5.jpg",
+      "previewImage": "https://i.ibb.co/prPdb5YV/caftan-5.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000037,
+      "image": "https://i.ibb.co/ymW6fJGV/gown-4.jpg",
+      "previewImage": "https://i.ibb.co/W9jrHw6/caftan-4.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000038,
+      "image": "https://i.ibb.co/spdj80Gz/gown-3.jpg",
+      "previewImage": "https://i.ibb.co/d4nXc1F8/caftan-3.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000039,
+      "image": "https://i.ibb.co/ns59879F/gown-2.jpg",
+      "previewImage": "https://i.ibb.co/8gns5FnN/caftan-2.jpg",
+      "category": "caftan"
+    },
+    {
+      "id": 1738000000040,
+      "image": "https://i.ibb.co/2VFJC35/gown-1.jpg",
+      "previewImage": "https://i.ibb.co/Rrbgr5h/caftan-1.jpg",
+      "category": "caftan"
+    }
+  ],
+  "stories": []
+}
